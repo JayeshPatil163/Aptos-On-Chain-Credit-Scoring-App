@@ -1,0 +1,16 @@
+[package]
+name = "On-Chain-Credit-Scoring-App"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = '0xfc1a833844fc88c4cae1e2c58184e08dc2e70ac300e59b40976e499f0ded3e43'
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
