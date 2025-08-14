@@ -85,5 +85,3 @@ We envision a future where creditworthiness is determined by verifiable on-chain
 - **Late Payment**: -25 points (minimum 50)
 
 ---
-
-*For contract deployment, integration support, or technical questions, please refer to the Aptos documentation or contact the development team.*
